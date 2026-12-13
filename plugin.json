@@ -1,0 +1,14 @@
+{
+  "name": "opencode-subagent",
+  "displayName": "OpenCode Free-Model Subagent",
+  "version": "1.0.0",
+  "description": "Universal skill and Antigravity plugin that delegates execution to OpenCode on dynamically discovered free AI models while the primary AI handles reasoning, direction, and verification.",
+  "author": "offx-zinth",
+  "homepage": "https://github.com/offx-zinth/opencode-subagent-skill",
+  "repository": "https://github.com/offx-zinth/opencode-subagent-skill",
+  "suggestedPrompts": [
+    "Discover the best free model available and use OpenCode to refactor this module, then verify the tests pass.",
+    "List the free tool-calling models configured in my OpenCode setup.",
+    "Design the implementation plan, then delegate all coding to OpenCode on a free model and review the result."
+  ]
+}

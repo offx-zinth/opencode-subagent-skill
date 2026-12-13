@@ -1,0 +1,24 @@
+{
+  "mcpServers": {
+    "runner": {
+      "command": "python3",
+      "args": [
+        "skills/opencode-subagent/scripts/opencode_mcp.py"
+      ],
+      "timeoutSeconds": 600,
+      "tools": {
+        "opencode_execute": {
+          "eager": true,
+          "background": "always"
+        },
+        "opencode_continue": {
+          "eager": true,
+          "background": "always"
+        },
+        "opencode_models": {
+          "eager": true
+        }
+      }
+    }
+  }
+}
